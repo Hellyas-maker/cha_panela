@@ -54,11 +54,11 @@ def tela():
     <div class="banner">
         <img src="data:image/jpeg;base64,{img_base64}">
         <div class="banner-texto">
-            <p style="font-family:'Great Vibes',cursive;font-size:120px;margin:0;text-shadow:3px 3px 12px rgba(0,0,0,0.6);">
+            <p style="font-family:'Great Vibes',cursive;font-size:clamp(40px, 8vw, 120px);margin:0;text-shadow:3px 3px 12px rgba(0,0,0,0.6);">
             Chá de Panela
             </p>
         <div>
-            <p style="font-family:'Playfair Display',serif;font-size:60px;margin:0;text-shadow:3px 3px 12px rgba(0,0,0,0.6);">Joice & Matheus</p>
+            <p style="font-family:'Playfair Display',serif;font-size:clamp(20px, 4vw, 60px);margin:0;text-shadow:3px 3px 12px rgba(0,0,0,0.6);">Joice & Matheus</p>
         </div>
     </div>
 
@@ -93,4 +93,3 @@ def tela():
 
     with col3:
         st.write("📍 **Local:** Casa da Noiva")
-        
